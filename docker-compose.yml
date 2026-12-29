@@ -1,6 +1,7 @@
 services:
   bot:
     build: .
+    image: ghcr.io/geril07/fetchly:latest
     env_file: .env
     volumes:
       - db:/data              # SQLite file
